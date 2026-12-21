@@ -13,27 +13,24 @@ related_posts: true
 
 My presentations often include a fair share of math equations and videos/ animation. Although making a presentation in Beamer is always an option however as of now, embedding animation or video in a Beamer-generated PDF isn't very intuitive or natively supported. So, I have always opted for PowerPoint because of the ease of use. While equation editor in MS Word and PowerPoint has improved drastically over the last few years, it's still nowhere near what LaTeX can produce. Additionally, I already have equations written in LaTeX and I use Overleaf these days for LaTeX.
 
-
 ## LaTeXiT and PowerPoint
 
 After I got the 2022 M2 Macbook Air, I was looking for a way to integrate LaTeX into MS PowerPoint. Previously, I had the full LaTeX distribution installed via MacTeX and I used the IguanaTex plugin to generate the LaTeX equation within the PowerPoint. But this time around, I was reluctant to install the full MacTeX distribution as it would occupy 8 GB+ space on my SSD. MacTeX is essentially TexLive distribution specific to macOS. On Windows, the popular Tex distribution is MiKTeX. Anyway, also to use IguanaTex on Apple Silicon processors, MS PowerPoint needs to be run with the "Open with Rosetta" option. Rosetta is a software that emulates Intel x86 architecture for Apple's ARM silicon processor, but that comes with a performance penalty. I decided not to opt in for that either.
 
-
-
 Considering the situations at hand, my new workflow for having LaTeX equations in the PowerPoint slides requires the installation of BasicTeX, Ghostscript, and LaTeXiT. BasicTeX is a lightweight TeX distribution (only a few hundred megabytes) of MacTeX, Ghostscript is a rendering package of PostScript and PDF, and LaTeXiT is a very lightweight equation editor. Download BasicTeX and ghostscript [from here](https://www.tug.org/mactex/morepackages.html). Install in this order; first BasicTeX and then Ghostscript. Both of these come as .pkg files, so the installation procedure is straightforward and no customization is necessary. Now [download and install LaTeXiT from here](https://www.chachatelier.fr/latexit). The installation process is trivial. Open LaTeXiT and then from the Menu bar on the top of the screen, go to Settings. Make sure your export format is "PDF Vector Output". You can also export the equations in .png, .jpg, .tiff, .eps, and .svg format, but I found PDF to be the most compatible format which you can easily edit later by dragging and dropping to LaTeXiT.
-
 
 You can now start typing equations and if you click on the LaTeXiT icon, it will produce the beautifully crafted LaTeX formula in the preview box on the top. You can drag it to the Desktop Window and it will be saved as a PDF file. You can also directly drag it to a PowerPoint slide. It will embed there as an image. If you'd like to edit the equation later, you can drag that image to the preview window of LaTeXiT, it will generate the .tex code for you which you can edit and repeat the process of drag and embed. There are two things I should mention about this workflow:
 
-  - BasicTeX does not have all the packages you may need and manual installation of the packages might be needed. We will see how to do that.
-  - I would have loved it even more if LaTeXiT had a PowerPoint plug-in like IguanaTeX. I wish the developer steps forward at some point.
+- BasicTeX does not have all the packages you may need and manual installation of the packages might be needed. We will see how to do that.
+- I would have loved it even more if LaTeXiT had a PowerPoint plug-in like IguanaTeX. I wish the developer steps forward at some point.
 
 ### LaTeXiT Settings (optional)
 
 In the typesettings tab, you can create your preamble. This is what my current preamble looks like:
 
 {% raw %}
-``` latex
+
+```latex
 \documentclass[12pt]{article}
 
 \usepackage[utf8]{inputenc}
@@ -56,10 +53,11 @@ In the typesettings tab, you can create your preamble. This is what my current p
 \DeclareMathOperator{\curl}{curl}
 \DeclareMathOperator{\sgn}{sign}
 ```
+
 {% endraw %}
 
-
 LaTeX packages, dsfont and mathtools, are not part of the BasicTeX distribution. So, I had to install them manually. If you'd like to see what LaTeX packages are installed in your distribution, type:
+
 ```
 tlmgr list --only-installed
 ```
@@ -79,6 +77,7 @@ Since I already installed BasicTeX, I decided to give local LaTeX compilation a 
 ```
 sudo tlmgr install chktex synctex latexmk texcount latexindent
 ```
+
 Now we need to get the PATH for these packages to be included in the LaTeX Workshop settings inside VS Code. To get the path for each package, on the terminal, type:
 
 ```

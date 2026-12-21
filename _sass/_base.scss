@@ -126,7 +126,6 @@ blockquote {
   }
 }
 
-
 // Checklist
 ul.task-list {
   list-style-type: none; /* Remove bullets from all levels */
@@ -142,13 +141,11 @@ ul.task-list input[type="checkbox"] {
   vertical-align: middle;
 }
 
-
 // Math
 .equation {
   margin-bottom: 1rem;
   text-align: center;
 }
-
 
 // Caption
 .caption {
@@ -157,8 +154,6 @@ ul.task-list input[type="checkbox"] {
   margin-bottom: 1.5rem;
   text-align: center;
 }
-
-
 
 // Card
 .card {
@@ -182,8 +177,6 @@ ul.task-list input[type="checkbox"] {
     }
   }
 }
-
-
 
 // Citation
 .citation,
@@ -241,7 +234,6 @@ ul.task-list input[type="checkbox"] {
     }
   }
 }
-
 
 // Navbar customization
 .navbar {
@@ -377,8 +369,6 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-
-
 // Social (bottom)
 .social {
   text-align: center;
@@ -435,10 +425,9 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-
 // Footer
 footer.fixed-bottom {
-  clear:both;
+  clear: both;
   background-color: var(--global-footer-bg-color);
   font-size: 0.75rem;
 
@@ -469,7 +458,6 @@ footer.sticky-bottom {
     text-align: center;
   }
 }
-
 
 // CV
 .cv {
@@ -504,7 +492,6 @@ footer.sticky-bottom {
     max-width: 50%;
   }
 }
-
 
 // Blog
 .header-bar {
@@ -604,7 +591,6 @@ footer.sticky-bottom {
   }
 }
 
-
 // Distill
 .distill {
   a:hover {
@@ -612,7 +598,6 @@ footer.sticky-bottom {
     text-decoration: none;
   }
 }
-
 
 // Projects
 .projects {
@@ -676,7 +661,6 @@ footer.sticky-bottom {
   }
 }
 
-
 //Listing obbjects (surfboard): added by Bibekananda Datta
 .list {
   display: flex;
@@ -725,7 +709,7 @@ footer.sticky-bottom {
   }
 }
 
-// liquid tage for collapsible blocks: 
+// liquid tage for collapsible blocks:
 // copied from _distill.scss by Bibekananda Datta
 details {
   color: var(--global-text-color);
@@ -747,7 +731,6 @@ details {
     margin-bottom: 0.5rem;
   }
 }
-
 
 // Publications
 .publications {

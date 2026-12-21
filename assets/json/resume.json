@@ -78,7 +78,7 @@
       "summary": "Investigated failure mechanisms in copper interconnects and intermetallic growth in Cu–Sn microsolder joints for 3D microelectronics packaging."
     }
   ],
-  
+
   "awards": [
     {
       "title": "Best Poster Award (Soft Matter)",
@@ -124,23 +124,13 @@
       "name": "Programming",
       "level": "",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Fortran",
-        "MATLAB",
-        "C",
-        "Python"
-      ]
+      "keywords": ["Fortran", "MATLAB", "C", "Python"]
     },
     {
       "name": "Computational tools",
       "level": "",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Abaqus",
-        "ANSYS",
-        "LS-DYNA",
-        "FEniCSx"
-      ]
+      "keywords": ["Abaqus", "ANSYS", "LS-DYNA", "FEniCSx"]
     }
   ],
 

@@ -18,16 +18,13 @@ The project originally started in 2003 and was known as `FEniCS`. In 2020, the d
 
 Both `FEniCSx` and `FEniCS` are available on Linux, macOS, and Windows. You can download and install it in different ways. Check out the [options here for FEniCSx](https://github.com/FEniCS/dolfinx) and [legacy FEniCS](https://fenicsproject.org/download/archive/). For both versions, my preferred approach is to install them via Anaconda.
 
-
 ## Installation on Windows
 
 This step in only applicable if you are using Windows. You will have to set up Windows Subsystem for Linux (WSL) to use Anaconda-based installation of `FEniCSx` and legacy `FEniCS`. WSL is a virtual Linux environment within Windows that allows you to use Linux command line tools and GUI applications. If you are on macOS or Linux, you can skip this step. If you are on Windows and already have installed WSL, it still might be interesting to download the recommended applications/ tools, such as VS Code.
 
+## Get your tools ready first
 
-## Get your tools ready first 
-
-*It's best to have your tools with you. If you don't, you're apt to find something you didn't expect and get discouraged.* -- Stephen King.
-
+_It's best to have your tools with you. If you don't, you're apt to find something you didn't expect and get discouraged._ -- Stephen King.
 
 ### PowerShell 7
 
@@ -44,7 +41,7 @@ different operating systems. To learn more, [check this](https://learn.microsoft
 
     This command will return the available PowerShell versions to install. I do not recommend installing the `.preview` version.
 
-3. Now install the stable release of PowerShell using the following command:
+3.  Now install the stable release of PowerShell using the following command:
 
     ```
     winget install --id Microsoft.Powershell --source winget
@@ -74,56 +71,55 @@ Visual Studio Code is a cross-platform code editor from Microsoft. You can insta
 
 4.  Once installed, add the extension packs for Python, Remote Development, and Jupyter, from Microsoft. These packages will be necessary for smooth operation.
 
-
 ### Windows Subsystem for Linux (WSL)
-
 
 1. The current stable version for Windows Subsystem for Linux is WSL2 and this is the default installation. Open PowerShell 7.X.Y (your current installation version) as **administrator** using the Terminal app from the Windows Start menu and then type the following command:
 
-    ```
-    wsl --list --online
-    ```
-    This command will show you currently available Linux distributions on Windows.
+   ```
+   wsl --list --online
+   ```
 
-2.  Install the latest LTS version of Ubuntu which is Ubuntu 22.04.02 LTS:
+   This command will show you currently available Linux distributions on Windows.
 
-    ``` 
-    wsl --install -d Ubuntu
-    ```
+2. Install the latest LTS version of Ubuntu which is Ubuntu 22.04.02 LTS:
 
-    It will ask you to create a user account and set a password. The installation process is fast and straightforward.
+   ```
+   wsl --install -d Ubuntu
+   ```
 
-3.  Once Ubuntu in WSL is installed, you can use it similarly to a regular Ubuntu distribution. To run Ubuntu, open it from the Terminal application option. If this is your first time using Linux, you can familiarize yourself with [some commands and operations from here](https://ubuntu.com/tutorials/command-line-for-beginners).
+   It will ask you to create a user account and set a password. The installation process is fast and straightforward.
 
-4.  Now update the Ubuntu distribution and install two packages for WSL virtual display settings.
+3. Once Ubuntu in WSL is installed, you can use it similarly to a regular Ubuntu distribution. To run Ubuntu, open it from the Terminal application option. If this is your first time using Linux, you can familiarize yourself with [some commands and operations from here](https://ubuntu.com/tutorials/command-line-for-beginners).
 
-    ```
-    sudo apt update && upgrade
-    sudo apt install xvfb libgl1-mesa-glx
-    ```
-    The first command will ask for your password. Proceed as needed.
+4. Now update the Ubuntu distribution and install two packages for WSL virtual display settings.
 
-5.  To open Windows like `File Explorer` from Ubuntu, type:
+   ```
+   sudo apt update && upgrade
+   sudo apt install xvfb libgl1-mesa-glx
+   ```
 
-    ```
-    explorer.exe .
-    ```
-    You can open the WSL home directory and browse, copy, and move files like Windows.
+   The first command will ask for your password. Proceed as needed.
 
-6.  Once you have installed Ubuntu in WSL and VS Code, you can follow these tutorials to get yourself more familiarized with the VS Code environments and capabilities in WSL from these resources: <https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode> and <https://code.visualstudio.com/docs/remote/wsl-tutorial>.
+5. To open Windows like `File Explorer` from Ubuntu, type:
 
-7.  To use packages and libraries installed in WSL, start VS Code from the Ubuntu terminal.
+   ```
+   explorer.exe .
+   ```
 
+   You can open the WSL home directory and browse, copy, and move files like Windows.
+
+6. Once you have installed Ubuntu in WSL and VS Code, you can follow these tutorials to get yourself more familiarized with the VS Code environments and capabilities in WSL from these resources: <https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode> and <https://code.visualstudio.com/docs/remote/wsl-tutorial>.
+
+7. To use packages and libraries installed in WSL, start VS Code from the Ubuntu terminal.
 
 ## Anaconda on Linux (WSL) and macOS
 
 If this is the first time you are using Python, then sit back, it is going to get confusing like this [xkcd comic](https://xkcd.com/1987/). Even if you are experienced in Python, you might find this interesting.
 
-Most of the Python-based libraries and packages often depend on other libraries and packages (called dependencies). Installing the right version of those packages and maintaining them is often a complex task even for experienced developers. So, I will use a popular Python distribution, Anaconda, to manage all the Python-based libraries and relevant dependencies. Anaconda uses the `conda` package manager and works well with `pip` (Python's default package manager). Installation of Anaconda comes with popular Python packages such as NumPy, SciPy, Matplotlib, and *\<insert hundred other packages here\>*. It also comes with Jupyter Notebook and Spyder IDE. Anaconda also has a minimalist version, called Miniconda, which is lightweight because it only includes the `conda` manager and a few packages. I strongly recommend installing Anaconda instead of Miniconda.
-
+Most of the Python-based libraries and packages often depend on other libraries and packages (called dependencies). Installing the right version of those packages and maintaining them is often a complex task even for experienced developers. So, I will use a popular Python distribution, Anaconda, to manage all the Python-based libraries and relevant dependencies. Anaconda uses the `conda` package manager and works well with `pip` (Python's default package manager). Installation of Anaconda comes with popular Python packages such as NumPy, SciPy, Matplotlib, and _\<insert hundred other packages here\>_. It also comes with Jupyter Notebook and Spyder IDE. Anaconda also has a minimalist version, called Miniconda, which is lightweight because it only includes the `conda` manager and a few packages. I strongly recommend installing Anaconda instead of Miniconda.
 
 1.  This step is only for macOS. Install `xcode` command line tools to obtain basic development libraries and features. On the macOS terminal, type:
-    
+
     ```
     xcode-select --install
     ```
@@ -133,38 +129,39 @@ Most of the Python-based libraries and packages often depend on other libraries 
 3.  On macOS, you can download the graphical installer and install it like every other software by following the on-screen instructions. Alternatively, you can download the installation script and use the command line to install Anaconda like Linux. Details of the installation procedure are [available here](https://docs.anaconda.com/anaconda/install/mac-os/).
 
 4.  For WSL, download the installation script. Open the Ubuntu terminal and use the following command to download the script to the WSL home directory:
-    
+
     ```
     wget https://repo.anaconda.com/archive/Anaconda3-2023.03-Linux-x86_64.sh
     ```
+
     `Anaconda3-2023.03-Linux-x86_64` is the latest version of Anaconda for Linux available at the time this is being written. Check for the [versions here](https://repo.anaconda.com/archive/). Replace it with the current stable version for download and installation.
 
 5.  Once it is copied in the home directory, you can run the following command on the Ubuntu terminal for installation:
-    
+
     ```
     bash Anaconda3-2023.03-Linux-x86_64
     ```
+
     It will ask you to read the license agreement and your permission for installation. Proceed as needed.
 
 6.  Close the Ubuntu terminal and open it back, you will see the base environment for Anaconda is now available. This is how your terminal is going to look like:
 
     ```
-    (base) $ 
+    (base) $
     ```
 
 7.  Check out these operations and [commands for using Conda](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf).
 
-
-
 ## FEniCSx on Linux and macOS
 
-1.  Once Anaconda is properly installed, create an environment for `FEniCSx`. In addition to the `dolfinx` library, I  will install `mpich`, `pyvista`, `cycler`, and `matplotlib`. `mpich` allows parallel processing of different operations within`FEniCSx` and the other three packages are used for quick visualization. Standard installation of Anaconda already comes with these three packages but I will still need to install them inside the `FEniCSx` environment.
+1.  Once Anaconda is properly installed, create an environment for `FEniCSx`. In addition to the `dolfinx` library, I will install `mpich`, `pyvista`, `cycler`, and `matplotlib`. `mpich` allows parallel processing of different operations within`FEniCSx` and the other three packages are used for quick visualization. Standard installation of Anaconda already comes with these three packages but I will still need to install them inside the `FEniCSx` environment.
 
     ```
     (base)    $ conda create -n fenicsx
     (base)    $ conda activate fenicsx
     (fenicsx) $ conda install -c conda-forge fenics-dolfinx mpich pyvista matplotlib cycler
     ```
+
     `pyvista` supports plotting higher-order unstructured mesh in Jupyter Notebook environments. `matplotlib` lacks support for higher-order unstructured mesh. So, it is recommended to use `pyvista` for quick visualization. But you can still use `matplotlib` for regular plotting.
 
 2.  To uninstall `FEniCSx` packages from Anaconda, you will have to uninstall everything within the environment. Before you proceed to uninstall check if the `FEniCSx` environment is active in the terminal. If it is active, then deactivate it first and proceed to uninstall the packages.
@@ -174,7 +171,7 @@ Most of the Python-based libraries and packages often depend on other libraries 
     (base)    $ conda remove -n fenicsx --all
     (base)    $ conda clean --all
     ```
-    
+
     It will ask your permission; proceed as needed. `FEniCSx` should be completely uninstalled now.
 
 ## Legacy FEniCS on Linux and macOS (optional)
@@ -196,7 +193,6 @@ A lot of the tutorials, examples, and published codes are still written in legac
     (base)   $ conda remove -n fenics --all
     (base)   $ conda clean --all
     ```
-    
 
 ## An alternative way to install on Ubuntu (not recommended)
 
@@ -216,7 +212,7 @@ A lot of the tutorials, examples, and published codes are still written in legac
     sudo apt purge fenicsx
     sudo apt purge --auto-remove fenicsx
     ```
-    
+
 3.  Legacy `FEniCS` can be installed using this approach as well. Please make sure to use `fenics` instead of `fenicsx` in the command line for installing and uninstalling legacy `FEniCS`.
 
 ### Test your FEniCSx installation
@@ -226,11 +222,13 @@ A lot of the tutorials, examples, and published codes are still written in legac
     ```
     (base) $ conda activate fenicsx
     ```
+
     Now you should see:
 
     ```
-    (fenicsx) $ 
+    (fenicsx) $
     ```
+
     In case you close your terminal and reopen it, you will see the `(base)` environment is active by default. You will have to activate `(fenicsx)` environment using the above command.
 
 2.  Create a directory called `fenicsx-code` in our WSL home directory and navigate to it:
@@ -240,14 +238,14 @@ A lot of the tutorials, examples, and published codes are still written in legac
     (fenicsx) $ cd fenicsx-code
     ```
 
-3. Copy the following Python code and save it as `poisson.py` using VS Code in the above directory. This code solves a simple 2D Poisson problem. Technical details of this code is [described here](https://jsdokken.com/dolfinx-tutorial/chapter1/fundamentals).
+3.  Copy the following Python code and save it as `poisson.py` using VS Code in the above directory. This code solves a simple 2D Poisson problem. Technical details of this code is [described here](https://jsdokken.com/dolfinx-tutorial/chapter1/fundamentals).
 
-    ``` python
+    ```python
     import os
     import numpy
     import ufl
     import dolfinx
-    from dolfinx import mesh, fem, io, plot 
+    from dolfinx import mesh, fem, io, plot
     from mpi4py import MPI
     from petsc4py import PETSc
     import pyvista as pv

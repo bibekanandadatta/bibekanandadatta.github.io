@@ -11,6 +11,7 @@ on:
       - "**.js"
       - "**.liquid"
       - "**/*.md"
+      - ".github/scripts/check_links.py"
       - "**.yml"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/lighthouse-badger.yml"
@@ -26,6 +27,7 @@ on:
       - "**.js"
       - "**.liquid"
       - "**/*.md"
+      - ".github/scripts/check_links.py"
       - "**.yml"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/lighthouse-badger.yml"
@@ -36,11 +38,23 @@ jobs:
   link-checker:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v1.9.0
+      - name: Check external links in source files
+        id: links
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
-          fail: true
-          # removed md files that include liquid tags
-          args: --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --verbose --no-progress './**/*.md' './**/*.html'
+          # Local URLs only exist after Jekyll builds them. The site workflow checks those.
+          args: >-
+            --root-dir "$GITHUB_WORKSPACE" --scheme http --scheme https
+            --extensions md,html --exclude-path _site --exclude-path node_modules
+            --exclude-path vendor --exclude-all-private
+            --max-concurrency 6 --max-retries 1 --timeout 20 --no-progress .
+          format: json
+          output: lychee/report.json
+          # The next step reviews the report and fails on broken links or checker errors.
+          fail: false
+      - name: Report unreachable sites and fail on broken links
+        env:
+          LYCHEE_STATUS: ${{ steps.links.outputs.exit_code }}
+        run: python3 .github/scripts/check_links.py

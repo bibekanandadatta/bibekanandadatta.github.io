@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I passed my PhD defense at Johns Hopkins University! My dissertation is titled *Coupled Theory and Computational Modeling of Active Hydrogels*.
+I passed my PhD defense at Johns Hopkins University! My dissertation is titled _Coupled Theory and Computational Modeling of Active Hydrogels_.
