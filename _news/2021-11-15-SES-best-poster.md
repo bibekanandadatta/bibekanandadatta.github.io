@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[Won best poster award](https://me.jhu.edu/news/graduate-students-win-poster-awards-at-2021-ses-conference/) at SES 2021 Virtual Month in Soft Matter division. Zheliang, Brett, and Adyota won as well. :grinning:
+I won a [Best Poster Award](https://me.jhu.edu/news/graduate-students-win-poster-awards-at-2021-ses-conference/) in the Soft Matter category at SES 2021 Virtual Month! Zheliang, Brett, and Adyota won awards too. :grinning:

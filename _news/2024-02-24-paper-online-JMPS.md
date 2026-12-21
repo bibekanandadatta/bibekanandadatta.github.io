@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper on the modeling of reactive DNA hydrogel [in JMPS is now available online](https://doi.org/10.1016/j.jmps.2024.105568).
+Our [paper on how DNA hydrogels grow and remodel](https://doi.org/10.1016/j.jmps.2024.105568) is now online in the *Journal of the Mechanics and Physics of Solids*.

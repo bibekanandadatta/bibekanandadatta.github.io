@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Pre-print of modeling strain rate-induced glass transition of elastomers is [available on arXiv](https://doi.org/10.48550/arXiv.2601.05405).
+Our [preprint on how strain rate affects the glass transition in elastomers](https://arxiv.org/abs/2601.05405) is now available on arXiv.

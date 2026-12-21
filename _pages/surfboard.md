@@ -52,12 +52,10 @@ nav_order: 8
         <li> Prof. A. Bower's:
           <ul>
             <li> <a href="http://solidmechanics.org/index.html"> Book on Solid Mechanics </a> </li>
-            <li> <a href="https://www.brown.edu/Departments/Engineering/Courses/En2340/"> Course on Computational Mechanics </a> </li>
             <li> <a href="https://github.com/albower/EN234_FEA"> FEM Code on GitHub </a> </li>
           </ul>
         </li>
         <li> <a href="https://imechanica.org/node/1551"> iMechanica Solid Mechanics lectures </a> </li>
-        <li> <a href="https://imechanica.org/files/Writing%20User%20Subroutines%20with%20ABAQUS_0.pdf"> Abaqus user subroutine lecture </a> </li>
         <li> <a href="http://www.continuummechanics.org"> Continuum Mechanics by Bob McGinty </a> </li>
         <li> <a href="http://heath.cs.illinois.edu/scicomp/"> Heath's lecture on Scientific Computing </a> </li>
         <li> <a href="https://fortran-lang.org/learn/os_setup/"> Getting started with Fortran </a> </li>

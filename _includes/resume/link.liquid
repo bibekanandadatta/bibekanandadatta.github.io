@@ -1,0 +1,6 @@
+{% assign link_url = include.url | strip %}
+{% if link_url == empty %}
+  {{ include.label | escape_once }}
+{% else %}
+  <a href="{{ link_url | escape_once }}">{{ include.label | escape_once }}</a>
+{% endif %}

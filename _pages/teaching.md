@@ -2,20 +2,21 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Classes and workshops that I assisted or taught 
+description: Courses and workshops I taught or helped teach
 nav: true
 nav_order: 5
 ---
 
-I have been fortunate enough to be actively involved in educating next generation engineers as a teaching assistant and instructor during my graduate studies. Currently, my teaching interests are centered around **solid mechanics** and **computational methods**. Given that I hold the permission, if you would like to access to the course materials for any of the following classes, send me an email.
+During my graduate studies, I was fortunate to help train the next generation of engineers as a teaching assistant and instructor. My teaching interests center on **solid mechanics** and **computational methods**. If you’d like access to materials from any of the courses below, please email me. I’m happy to share what I have permission to distribute.
 
 ---
 
 ### Johns Hopkins University, Baltimore, MD
 
-As a **Teaching Assistant**, I graded homework and exams, held office hours, and guest lectured in the following classes:
-- EN.530.605 Mechanics of Solids and Materials-I (20 graduate students) in Fall 2022.
-- EN.530.430 Applied Finite Element Analysis (10 undergraduate students) in Fall 2021.
+As a **teaching assistant**, I graded homework and exams, held office hours, and gave guest lectures in the following courses.
+
+- EN.530.605 Mechanics of Solids and Materials I (20 graduate students) in fall 2022.
+- EN.530.430 Applied Finite Element Analysis (10 undergraduate students) in fall 2021.
 
 ---
 
@@ -23,19 +24,17 @@ As a **Teaching Assistant**, I graded homework and exams, held office hours, and
 
 #### Instructor
 
-I lectured theory and hands-on laboratory classes, graded homework, projects, and exams in ME 313 Engineering Analysis (20 undergraduate students) in Summer 2020.
+In summer 2020, I taught ME 313 Engineering Analysis to 20 undergraduate students. I gave lectures, led hands-on lab sessions, and graded homework, projects, and exams.
 
 #### Teaching Assistant
 
-I held hands-on laboratory classes, graded lab reports and exams, and held office hours for the following classes:
+I led hands-on lab sessions, graded lab reports and exams, and held office hours for the following courses.
 
-- ME 313 Engineering Analysis (60 undergraduate students) in Fall 2019 and Spring 2020.
-- ME 306 Thermal and Fluids Laboratory (60 undergraduates) and ME 419 Air Conditioning (20 undergraduate students) in Spring 2019.
+- ME 313 Engineering Analysis (60 undergraduate students) in fall 2019 and spring 2020.
+- ME 306 Thermal and Fluids Laboratory (60 undergraduate students) and ME 419 Air Conditioning (20 undergraduate students) in spring 2019.
 
 ---
 
 ### Independent Tutor
 
-I independently tutored Advanced Math and Physics to several junior and senior year high school students during my undergraduate studies (2012-2016).
-
-
+During my undergraduate studies (2012–2016), I tutored several high school juniors and seniors in advanced math and physics.

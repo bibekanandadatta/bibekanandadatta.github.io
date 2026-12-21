@@ -4,6 +4,9 @@ github_users:
 github_repos:
   - bibekanandadatta/Abaqus-UEL-Elasticity
   - bibekanandadatta/Abaqus-UEL-Hyperelasticity
+  - bibekanandadatta/Abaqus-UEL-Hydrogel
+  - bibekanandadatta/Abaqus-UEL-Polyelectrolyte_Gel
+  - bibekanandadatta/MATLAB-DMA2Prony
   - bibekanandadatta/JHU-Dissertation-Template
   - bibekanandadatta/JH-MechE-Dissertation-Proposal-Template
   - bibekanandadatta/LaTeX-Templates

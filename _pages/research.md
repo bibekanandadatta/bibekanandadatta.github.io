@@ -2,14 +2,18 @@
 layout: page
 title: Research
 permalink: /research/
-description: Projects that I am working on now or worked on before
+description: Current and past research projects
 nav: true
 nav_order: 2
 display_categories: [Current, Past]
 horizontal: false
 ---
 
-My current research focuses primarily on the multiphysics modeling of stimuli-responsive hydrogels. I use continuum scale models and coupled finite element method to understand the chemo-mechanical response of hydrogels subjected to temperature, pH, and ionic solution like environmental stimuli. Most of my research involves developing multi-physics frameworks and constitutive models, and eventually implementing them in finite element programs to perform simulations. Besides developing a fundamental understanding of a wide class of hydrogel materials, I also focus on exploiting such stimuli-responsive behaviors to develop devices that can be used in soft sensing and actuation for biomedical applications. 
+My research spans the theoretical, computational, and applied mechanics of materials and structures, with applications in manufacturing, energy absorption and harvesting, and biomedical devices. I use continuum theories, develop constitutive models, and employ finite element methods to investigate the response of polymeric materials and structures under extreme thermomechanical and chemo-mechanical loading conditions.
+
+My current research focuses on developing and applying multiphysics frameworks and numerical methods to model the behavior of additively manufactured polymers and heterogeneous polymer composites in extreme environments.
+
+Previously, I developed multiphysics theories and numerical frameworks to investigate the electro-chemo-mechanical response of hydrogels under varying environmental conditions. In addition to developing a fundamental understanding of hydrogel mechanics, I explored how their stimuli-responsive behavior could be harnessed to develop devices for soft sensing and actuation.
 
 I will update the pages for individual projects soon (I promise)!
 

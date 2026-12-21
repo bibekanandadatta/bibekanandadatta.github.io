@@ -3,7 +3,7 @@ layout: post
 title: Using LAPACK libraries with Intel Fortran and Abaqus user subroutines
 date: 2024-05-09 08:00:00-0400
 description: A simple tutorial to compile and link LAPACK libraries with Intel Fortran compiler 
-tags: Intel-MKL Intel-oneAPI Abaqus user-subroutines Fortran programming Visual-Studio LAPACK Finite-element
+tags: Intel-MKL Intel-oneAPI Abaqus user-subroutines Fortran programming Visual-Studio LAPACK finite-element
 categories: tutorial
 giscus_comments: false
 related_posts: true

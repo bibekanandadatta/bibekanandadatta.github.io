@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Finished my thesis proposal today. Technically, a PhD candidate now! :beers: :grin:
-
+I finished my thesis proposal today. I’m technically a PhD candidate now! :beers: :grin:

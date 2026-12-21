@@ -126,7 +126,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: My Blog # blog_name will be displayed in your blog page
-blog_description: a scrape book for my notes
+blog_description: a scrapbook for my notes
 permalink: /blog/:year/:title/
 
 # Pagination
@@ -179,8 +179,8 @@ collections:
 
 announcements:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 3 # leave blank to include all the news in the `_news` folder
+  scrollable: false
+  limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: true
@@ -210,9 +210,6 @@ exclude:
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
-  - Dockerfile
-  - docker-compose.yml
-  - docker-compose-slim.yml
   - FAQ.md
   - Gemfile
   - Gemfile.lock
@@ -312,6 +309,8 @@ scholar:
   details_link: Details
 
   query: "@*"
+  sort_by: [year, month, day]
+  order: descending
   group_by: year
   group_order: descending
 
@@ -323,7 +322,7 @@ enable_publication_badges:
 
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
-  [abbr, abstract, altmetric, arxiv, award, award_name, bibtex_show, blog, code, html, pdf, poster, preview, selected, slides, supp, video, website]
+  [abbr, abstract, altmetric, arxiv, award, award_name, bibtex_show, blog, code, google_scholar_id, html, pdf, poster, preview, selected, slides, supp, video, website]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
 max_author_limit: # leave blank to always show all authors
@@ -565,7 +564,6 @@ jsonresume:
   - basics
   - work
   - education
-  - publications
   - projects
   - volunteer
   - awards

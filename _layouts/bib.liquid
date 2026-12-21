@@ -133,9 +133,19 @@
     {% if entry.type == 'article' %}
       {% capture entrytype %}<em>{{entry.journal}}</em>{% endcapture %}
     {% elsif proceedings contains entry.type %}
-      {% capture entrytype %}<em>In {{entry.booktitle}}</em> {% endcapture %}
+      {% capture entrytype %}<em>In {{entry.booktitle}}</em>{% endcapture %}
+    {% elsif entry.howpublished %}
+      {% capture entrytype %}<em>{{ entry.howpublished }}</em>{% if entry.address %}, {{ entry.address }}{% endif %}{% endcapture %}
+    {% elsif entry.type == 'patent' %}
+      {% capture entrytype %}<em>U.S. Patent {{ entry.number }}</em>{% endcapture %}
     {% elsif thesis contains entry.type %}
       {% capture entrytype %}<em>{{entry.school}}</em> {% endcapture %}
+    {% elsif entry.type == 'techreport' %}
+      {% capture entrytype %}<em>{{ entry.institution }}</em>{% endcapture %}
+    {% elsif entry.publisher == 'arXiv' %}
+      {% capture entrytype %}<em>arXiv preprint {{ entry.eprint }}</em>{% endcapture %}
+    {% elsif entry.publisher == 'Zenodo' %}
+      {% capture entrytype %}<em>Zenodo {{ entry.type | downcase }}</em>{% endcapture %}
     {% else %}
       {% capture entrytype %}{% endcapture %}
     {% endif %}
@@ -217,8 +227,8 @@
       {% endif %}
     </div>
     {% if site.enable_publication_badges %}
-      {% assign entry_has_altmetric_badge = entry.altmetric or entry.doi or  entry.eprint or entry.pmid or entry.isbn %}
-      {% assign entry_has_dimensions_badge = entry.dimensions or entry.doi or entry.pmid %}
+      {% assign entry_has_altmetric_badge = entry.altmetric | default: entry.doi | default: entry.eprint | default: entry.pmid | default: entry.isbn %}
+      {% assign entry_has_dimensions_badge = entry.dimensions | default: entry.doi | default: entry.pmid %}
       {% assign entry_has_google_scholar_badge = entry.google_scholar_id %}
       {% if entry_has_altmetric_badge or entry_has_dimensions_badge or entry_has_google_scholar_badge %}
         <div class="badges">
@@ -247,7 +257,7 @@
               class="__dimensions_badge_embed__"
               {% if entry.doi %}
                 data-doi="{{ entry.doi }}"
-              {% else %}
+              {% elsif entry.pmid %}
                 data-pmid="{{ entry.pmid }}"
               {% else %}
                 data-id="{{ entry.dimensions }}"

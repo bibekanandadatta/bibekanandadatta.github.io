@@ -6,6 +6,7 @@ on:
       - master
       - main
     paths:
+      - "_bibliography/*.bib"
       - "assets/**"
       - "**.html"
       - "**.js"
@@ -14,9 +15,6 @@ on:
       - "**.yml"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
-      - "!.github/workflows/deploy-docker-tag.yml"
-      - "!.github/workflows/deploy-image.yml"
-      - "!.github/workflows/docker-slim.yml"
       - "!.github/workflows/lighthouse-badger.yml"
       - "!.github/workflows/prettier.yml"
       - "!lighthouse_results/**"
@@ -30,6 +28,7 @@ on:
       - master
       - main
     paths:
+      - "_bibliography/*.bib"
       - "assets/**"
       - "**.html"
       - "**.js"
@@ -38,9 +37,6 @@ on:
       - "**.yml"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
-      - "!.github/workflows/deploy-docker-tag.yml"
-      - "!.github/workflows/deploy-image.yml"
-      - "!.github/workflows/docker-slim.yml"
       - "!.github/workflows/lighthouse-badger.yml"
       - "!.github/workflows/prettier.yml"
       - "!lighthouse_results/**"

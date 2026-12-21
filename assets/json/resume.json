@@ -6,8 +6,9 @@
     "email": "",
     "phone": "",
     "url": "https://bibekanandadatta.com",
-    "summary": "Mechanical engineer by training with interests in understanding material behaviors through theory, computation, and experiments."
+    "summary": "Mechanical engineer specializing in solid mechanics, computational methods, and materials modeling, with research interests in understanding material behavior through theory, computation, and experiments."
   },
+
   "education": [
     {
       "institution": "Johns Hopkins University",
@@ -15,17 +16,17 @@
       "url": "https://jhu.edu",
       "area": "Mechanical Engineering",
       "studyType": "PhD",
-      "startDate": "2020-08-30",
-      "endDate": "2020-08-30"
+      "startDate": "2020-08",
+      "endDate": "2025-08"
     },
     {
-      "institution": "Washingon State University",
+      "institution": "Washington State University",
       "location": "Pullman, WA",
       "url": "https://wsu.edu",
       "area": "Mechanical Engineering",
       "studyType": "MS",
-      "startDate": "2017-08-15",
-      "endDate": "2019-08-30"
+      "startDate": "2017-08",
+      "endDate": "2019-08"
     },
     {
       "institution": "Bangladesh University of Engineering and Technology",
@@ -33,16 +34,55 @@
       "url": "https://buet.ac.bd",
       "area": "Mechanical Engineering",
       "studyType": "BS",
-      "startDate": "2012-05-07",
-      "endDate": "2017-02-27"
+      "startDate": "2012-05",
+      "endDate": "2017-02"
+    }
+  ],
+
+  "work": [
+    {
+      "name": "Los Alamos National Laboratory",
+      "position": "Postdoctoral Research Associate",
+      "url": "",
+      "startDate": "2025-10",
+      "endDate": "Present",
+      "summary": "Develop constitutive models and numerical methods to investigate the behavior of additively manufactured polymers and polymer composites in extreme environments."
+    },
+    {
+      "name": "Los Alamos National Laboratory",
+      "position": "Computational Solid Mechanics Graduate Intern",
+      "startDate": "2025-06",
+      "endDate": "2025-08"
+    },
+    {
+      "name": "Johns Hopkins University",
+      "position": "Graduate Research Assistant",
+      "url": "https://nguyenlab.wse.jhu.edu",
+      "startDate": "2020-08",
+      "endDate": "2025-08",
+      "summary": "Developed multiphysics frameworks, constitutive models, and numerical methods to investigate stimuli-responsive hydrogels for applications in soft sensing and robotics."
+    },
+    {
+      "name": "Washington State University",
+      "position": "Instructor and Research Associate",
+      "url": "",
+      "startDate": "2019-08",
+      "endDate": "2020-07",
+      "summary": "Developed a continuum dislocation plasticity model for additively manufactured metals and taught numerical methods for engineering analysis."
+    },
+    {
+      "name": "Washington State University",
+      "position": "Graduate Research Assistant",
+      "startDate": "2017-08",
+      "endDate": "2019-08",
+      "summary": "Investigated failure mechanisms in copper interconnects and intermetallic growth in Cu–Sn microsolder joints for 3D microelectronics packaging."
     }
   ],
   
   "awards": [
     {
-      "title": "Best Poster Award",
-      "category": "Soft Matter",
-      "date": "2021-08",
+      "title": "Best Poster Award (Soft Matter)",
+      "date": "2021-10",
       "awarder": "Society of Engineering Science (SES)",
       "url": "https://me.jhu.edu/news/graduate-students-win-poster-awards-at-2021-ses-conference/"
     },
@@ -59,9 +99,11 @@
       "icon": "fa-solid fa-tag",
       "keywords": [
         "Continuum mechanics",
-        "Multiphysics theory",
-        "Micromechanics",
-        "Computational methods"
+        "Multiphysics modeling",
+        "Constitutive modeling",
+        "Computational mechanics",
+        "Finite element methods",
+        "Micromechanics"
       ]
     },
     {
@@ -69,8 +111,9 @@
       "icon": "fa-solid fa-tag",
       "keywords": [
         "Polymers",
-        "Active hydrogels",
+        "Stimuli-responsive hydrogels",
         "Porous materials",
+        "Heterogeneous materials and composites",
         "Additively manufactured materials"
       ]
     }
@@ -101,76 +144,16 @@
     }
   ],
 
-  "work": [
-    {
-      "name": "Los Alamos National Laboratory",
-      "position": "Postdoctoral Research Associate",
-      "url": "",
-      "startDate": "2025-10",
-      "endDate": "Present",
-      "summary": "Theoretical and computational modeling of polymers in extreme environments."
-      // "highlights": ["Polymers", "Computational methods", "Applied mechanics"]
-    },
-    {
-      "name": "Johns Hopkins University",
-      "position": "Graduate Research Assistant",
-      "url": "https://nguyenlab.wse.jhu.edu",
-      "startDate": "2020-08",
-      "endDate": "2025-08",
-      "summary": "Performed research on understanding the multiphysics behaviors of soft hydrogel materials for soft sensing/ robotics, energy and water harvesting applications."
-      // "highlights": ["Soft material", "Computational methods", "Applied mechanics"]
-    },
-    {
-      "name": "Washington State University",
-      "position": "Instructor and Research Assoiciate",
-      "url": "",
-      "startDate": "2019-08",
-      "endDate": "2020-07",
-      "summary": "Developed continuum dislocation plasticity model for additively manufactured metals and taught classes on numerical method-based engineering analysis."
-    },
-    {
-      "name": "Washington State University",
-      "position": "Graduate Research Assistant",
-      "url": "https://nguyenlab.wse.jhu.edu",
-      "startDate": "2017-08",
-      "endDate": "2019-08",
-      "summary": "Performed research on failure mechanisms of Cu interconnects and growth of intermetallics in Cu-Sn micro solder joints in 3D electronic packagings."
-      // "highlights": []
-    }
-  ],
-
-
-  "publications": [
-    {
-      "name": "A finite viscoelastic constitutive model for low to high strain rate response of elastomers with application of strain rate-induced glass transition",
-      "publisher": "Journal of the Mechanics and Physics of Solids",
-      "releaseDate": "2026-08",
-      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022509626001882"
-    },
-    {
-      "name": "A Reactive Electrochemomechanical Theory for Growth and Remodeling of Polyelectrolyte Hydrogels and Application to Dynamic Polymerization of DNA Hydrogels",
-      "publisher": "Journal of the Mechanics and Physics of Solids",
-      "releaseDate": "2024-05",
-      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022509624000346"
-    },
-    {
-      "name": "Untethered Unidirectionally Crawling Gels Driven by Asymmetry in Contact Forces",
-      "publisher": "Science Robotics",
-      "releaseDate": "2022-12",
-      "url": "https://www.science.org/doi/10.1126/scirobotics.add2903"
-    }
-  ],
-
   "volunteer": [
     {
-      "organization": "MechE, Johns Hopkins University",
+      "organization": "Department of Mechanical Engineering, Johns Hopkins University",
       "position": "Organizer, Mechanics and Materials Seminar",
-      "startDate": "2023-08-30",
-      "endDate": "2024-04-29",
-      "summary": "Organized student-run seminar classes, managed communication, presentation schedule, speaker invitations, and food distribution."
+      "startDate": "2023-08",
+      "endDate": "2024-04",
+      "summary": "Organized a student-led seminar series in mechanics and materials, coordinated speaker invitations and presentation schedules, and managed communications and event logistics."
     },
     {
-      "organization": "Bandhan, Bangladesh Univ. Engg. and Tech.",
+      "organization": "Badhan, Bangladesh University of Engineering and Technology",
       "position": "Blood Donor",
       "startDate": "2012-05",
       "endDate": "2016-12"

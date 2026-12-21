@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper on the modeling of fiber-reinforced composite [in IJMS is now available online](https://doi.org/10.1016/j.ijmecsci.2023.108919).
+Our [paper on modeling interfaces in fiber-reinforced composites](https://doi.org/10.1016/j.ijmecsci.2023.108919) is now online in the *International Journal of Mechanical Sciences*.

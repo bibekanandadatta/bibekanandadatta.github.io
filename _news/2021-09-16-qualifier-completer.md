@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Passed the department qualifier exam for my PhD! :relieved: :smile:
-
+I passed my department’s PhD qualifying exam! :relieved: :smile:

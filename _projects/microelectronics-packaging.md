@@ -1,9 +1,10 @@
 ---
 layout: page
+permalink: /projects/microelectronics-packaging/
 title: Microelectronics packaging
-description: Studied electromigration and intermetallic growth in the interconnects of 2.5D/3D microelectronics packaging
+description: Investigated electromigration and intermetallic growth in interconnects for 2.5D and 3D microelectronics packaging
 img: 
-importance: 3
+importance: 4
 category: Past
 related_publications: true
 giscus_comments: false

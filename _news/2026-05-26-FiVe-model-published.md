@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper on finite viscoelastic modeling of strain rate-induced glass transition of amorphous elastomers is now [online on Journal of the Mechanics and Physics of Solids](https://doi.org/10.1016/j.jmps.2026.106687).
+Our [paper on a finite viscoelastic model for amorphous elastomers at low and high strain rates](https://doi.org/10.1016/j.jmps.2026.106687) is now online in the *Journal of the Mechanics and Physics of Solids*.

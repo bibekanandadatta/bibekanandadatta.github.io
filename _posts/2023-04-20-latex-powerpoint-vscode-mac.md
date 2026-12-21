@@ -32,6 +32,7 @@ You can now start typing equations and if you click on the LaTeXiT icon, it will
 
 In the typesettings tab, you can create your preamble. This is what my current preamble looks like:
 
+{% raw %}
 ``` latex
 \documentclass[12pt]{article}
 
@@ -55,6 +56,7 @@ In the typesettings tab, you can create your preamble. This is what my current p
 \DeclareMathOperator{\curl}{curl}
 \DeclareMathOperator{\sgn}{sign}
 ```
+{% endraw %}
 
 
 LaTeX packages, dsfont and mathtools, are not part of the BasicTeX distribution. So, I had to install them manually. If you'd like to see what LaTeX packages are installed in your distribution, type:

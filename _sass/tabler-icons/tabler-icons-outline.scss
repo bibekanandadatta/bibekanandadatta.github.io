@@ -697,7 +697,6 @@ $ti-icon-brand-discord: unicode("ece3");
 $ti-icon-brand-disney: unicode("f20a");
 $ti-icon-brand-disqus: unicode("edc9");
 $ti-icon-brand-django: unicode("f349");
-$ti-icon-brand-docker: unicode("edca");
 $ti-icon-brand-doctrine: unicode("ef6d");
 $ti-icon-brand-dolby-digital: unicode("f4d4");
 $ti-icon-brand-douban: unicode("f5ff");
@@ -6564,9 +6563,6 @@ $ti-icon-zzz-off: unicode("f440");
 }
 .#{$ti-prefix}-brand-django:before {
   content: $ti-icon-brand-django;
-}
-.#{$ti-prefix}-brand-docker:before {
-  content: $ti-icon-brand-docker;
 }
 .#{$ti-prefix}-brand-doctrine:before {
   content: $ti-icon-brand-doctrine;
